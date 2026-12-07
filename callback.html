@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Shores Publisher · Sign-in</title><link rel="stylesheet" href="stil.css"></head><body><main>
+<h1>Two Shores Publisher</h1>
+<div class="kart" id="k"><p>Reading the TikTok response…</p></div>
+<p class="soluk">This page only shows the one-time code TikTok sends back after sign-in, so the studio's own tool on our computer can finish connecting. Nothing is stored on this website.</p>
+<script>
+const p=new URLSearchParams(location.search), k=document.getElementById('k');
+if(p.get('code')){
+  k.innerHTML='<p>Signed in. Copy this code into the Two Shores Publisher tool:</p><p><input id="c" readonly style="width:100%;font:15px monospace;padding:8px"></p><p><button id="b">Copy</button> <span id="m"></span></p>';
+  const c=document.getElementById('c'); c.value=p.get('code');
+  document.getElementById('b').onclick=()=>{c.select();navigator.clipboard.writeText(c.value).then(()=>{document.getElementById('m').textContent='copied';});};
+}else if(p.get('error')){ k.innerHTML='<p>Sign-in was cancelled or failed: '+(p.get('error_description')||p.get('error'))+'</p>'; }
+else { k.innerHTML='<p>No sign-in response on this page.</p>'; }
+</script></main></body></html>
