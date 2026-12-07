@@ -1,0 +1,5 @@
+:root{--bg:#0f1218;--kart:#171c25;--yazi:#eee8dc;--soluk:#a9a294;--altin:#e8b860}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--yazi);font:17px/1.6 Georgia,serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px}h1{color:var(--altin);font-size:34px;margin:0 0 8px}
+h2{color:var(--altin);font-size:21px;margin-top:34px}a{color:var(--altin)}nav{margin:0 0 32px;font-size:15px}
+nav a{margin-right:18px}.soluk{color:var(--soluk);font-size:15px}.kart{background:var(--kart);padding:20px 24px;border-radius:10px;margin:18px 0}
